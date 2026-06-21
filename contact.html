@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Wrennon</title>
+<meta name="description" content="Tell us about your process. We'll show you what an AI agent built for it could look like.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="index.html" class="logo">Wrennon</a>
+    <div class="nav-links">
+      <a href="product.html">Product</a>
+      <a href="use-cases.html">Use cases</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="about.html">About</a>
+      <a href="blog.html">Blog</a>
+    </div>
+    <div class="nav-right">
+      <a href="contact.html" class="nav-cta">Book a call</a>
+      <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-menu">
+    <a href="product.html">Product</a>
+    <a href="use-cases.html">Use cases</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="about.html">About</a>
+    <a href="blog.html">Blog</a>
+    <a href="careers.html">Careers</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<header class="page-header">
+  <div class="wrap">
+    <div class="eyebrow">Contact</div>
+    <h1 class="page-title">Let's map<br>your <em>process</em>.</h1>
+    <p class="page-sub">Tell us a bit about how your team works. We'll follow up to set up a call.</p>
+  </div>
+</header>
+
+<section class="section" style="padding-top:0;">
+  <div class="wrap">
+    <div style="display:grid; grid-template-columns:1.3fr 1fr; gap:64px;">
+      <div>
+        <form id="contactForm" class="form-grid">
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Full name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required>
+            </div>
+            <div class="field">
+              <label for="company">Company</label>
+              <input type="text" id="company" name="company" placeholder="Company name" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="email">Work email</label>
+              <input type="email" id="email" name="email" placeholder="you@company.com" required>
+            </div>
+            <div class="field">
+              <label for="role">Role</label>
+              <input type="text" id="role" name="role" placeholder="Your role">
+            </div>
+          </div>
+          <div class="field">
+            <label for="usecase">What process are you looking to automate?</label>
+            <textarea id="usecase" name="usecase" placeholder="Tell us briefly about the workflow — customer support, internal ops, sales intake, etc." required></textarea>
+          </div>
+          <div>
+            <button type="submit" class="btn-primary">Send message</button>
+            <p class="form-note">This is a static demo form — no backend is connected yet.</p>
+          </div>
+        </form>
+        <div id="formSuccess" class="form-success">
+          ✓ Message received. We'll get back to you within one business day.
+        </div>
+      </div>
+
+      <div class="contact-info">
+        <div class="contact-info-item">
+          <span class="tag">Email</span>
+          <p>hello@wrennon.com</p>
+        </div>
+        <div class="contact-info-item">
+          <span class="tag">Response time</span>
+          <p>We typically reply within one business day.</p>
+        </div>
+        <div class="contact-info-item">
+          <span class="tag">For careers</span>
+          <p>See <a href="careers.html" style="color:var(--accent);">open roles</a> or mention it in the form.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-col">
+        <div class="logo">Wrennon</div>
+        <p class="footer-desc">Custom AI agents built around how your company actually works.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Product</h4>
+        <a href="product.html">How it works</a>
+        <a href="use-cases.html">Use cases</a>
+        <a href="pricing.html">Pricing</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="careers.html">Careers</a>
+      </div>
+      <div class="footer-col">
+        <h4>Get in touch</h4>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html">Book a call</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="foot-copy">© 2026 Wrennon</div>
+      <div class="foot-legal">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
